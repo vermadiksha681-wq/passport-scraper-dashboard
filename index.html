@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passport Scraper Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>Passport Social Media Scraper Dashboard</h1>
+        <p>Zebvo Newswire Private Limited Task - Real-Time Insights</p>
+    </div>
+
+    <div class="filters">
+        <input type="text" id="searchBar" placeholder="Search by keywords in original content or summary..." onkeyup="filterData()">
+        
+        <select id="platformFilter" onchange="filterData()">
+            <option value="">All Platforms</option>
+            <option value="Twitter/X">Twitter/X</option>
+            <option value="Reddit">Reddit</option>
+            <option value="YouTube">YouTube</option>
+        </select>
+        
+        <select id="categoryFilter" onchange="filterData()">
+            <option value="">All Categories</option>
+            <option value="Tatkal/Appointments">Tatkal/Appointments</option>
+            <option value="Scams/Fraud">Scams/Fraud</option>
+            <option value="General News & Guide">General News & Guide</option>
+        </select>
+
+        <button class="export-btn" onclick="exportToCSV()">Export Filtered CSV</button>
+    </div>
+
+    <div class="container" id="cardsContainer">
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
