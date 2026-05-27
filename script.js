@@ -9,7 +9,7 @@ async function fetchPosts() {
     } catch (error) {
         console.error("Error connecting to Spring Boot Backend:", error);
         document.getElementById('cardsContainer').innerHTML = 
-            "<p style='color:red; font-weight:bold;'>Error: Java backend server chal raha hai kya? PRAW connection verify karein.</p>";
+    "<p style='color:red; font-weight:bold;'>Error: Unable to connect to the Spring Boot backend server. Please verify if the API service is running on port 8080.</p>";
     }
 }
 
